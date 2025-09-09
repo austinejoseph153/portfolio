@@ -1,0 +1,18 @@
+[
+    {
+        "title":"Copper stud website",
+        "image_path":"{% static 'frontend/assets/images/project/cartel-home-2.jpeg' %}"
+    },
+    {
+        "title":"Tour and excursion website",
+        "image_path":"{% static 'frontend/assets/images/project/shore2shore-home.jpeg' %}"
+    },
+    {
+        "title":"Truck service website",
+        "image_path":"{% static 'frontend/assets/images/project/ohare-home.jpeg' %}"
+    },
+    {
+        "title":"Tour and excursion website",
+        "image_path":"{% static 'frontend/assets/images/project/shorexc-home.jpeg' %}"
+    }
+]
